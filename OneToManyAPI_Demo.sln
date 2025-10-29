@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OneToManyAPI_Demo", "OneToManyAPI_Demo\OneToManyAPI_Demo.csproj", "{0DB4951B-B252-4201-AAFD-71B21C7BFC5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DB4951B-B252-4201-AAFD-71B21C7BFC5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DB4951B-B252-4201-AAFD-71B21C7BFC5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DB4951B-B252-4201-AAFD-71B21C7BFC5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DB4951B-B252-4201-AAFD-71B21C7BFC5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2D8BEDE-6C58-46D5-91D3-EFC586DF74A2}
+	EndGlobalSection
+EndGlobal
